@@ -99,7 +99,7 @@ Las capturas del sistema están en [`/capturas`](capturas/). La entrega debe inc
 
 ## Demo
 
-El video demostrativo está en [`/demo/demo.mp4`](DEMO/demo.mp4).
+El video demostrativo está en [`/demo/demo.mp4`](demo/demo.mp4).
 
 ## Documentación
 
